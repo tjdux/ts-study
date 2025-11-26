@@ -40,6 +40,10 @@ const arr3: Array<number> = [123, 456];
 
 // 튜플: 길이가 고정된 배열
 const tuple: [number, number, string] = [123, 456, "hello"];
+// tuple[3] = "hi!" ⬅️ Error
+// Tuple type '[number, number, string]' of length '3' has no element at index '3'.
+// Type '"hi!"' is not assignable to type 'undefined'.
+tuple.push("hi!"); // ⬅️⬅️ 근데 이거는 가능;; 😓
 
 // as: 타입 강제 변환 (type assertion)
 let aa = 123;

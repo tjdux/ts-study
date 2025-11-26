@@ -14,3 +14,5 @@ const obj = { lat: 37.5, lon: 127.5 };
 //     lat: number;
 //     lon: number;
 // }
+
+export {};
