@@ -31,3 +31,5 @@ const x: X = { talk() {}, eat() {}, sleep() {}, walk() {} };
 interface X {
   walk: () => void;
 }
+
+export {};
