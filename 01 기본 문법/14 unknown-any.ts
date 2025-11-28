@@ -25,3 +25,5 @@ try {
   (error as Error).message;
 }
 // var error: unknown
+
+export {};
