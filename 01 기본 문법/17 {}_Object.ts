@@ -13,3 +13,5 @@ if (z) {
   z;
   // const z: {}
 }
+
+export {};
